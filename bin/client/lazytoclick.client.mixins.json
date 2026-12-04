@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "com.lazytoclick.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "DrawContextMixin",
+    "HandledScreenMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

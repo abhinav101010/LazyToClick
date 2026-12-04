@@ -1,0 +1,36 @@
+{
+	"schemaVersion": 1,
+	"id": "lazytoclick",
+	"version": "${version}",
+	"name": "LazyToClick",
+	"description": "Automatically clicks slots that are highlighted green in open inventories.",
+	"authors": [
+		"LazyToClick"
+	],
+	"license": "MIT",
+	"icon": "assets/lazytoclick/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.lazytoclick.LazyToClickClient"
+		],
+		"modmenu": [
+			"com.lazytoclick.gui.LazyToClickModMenu"
+		]
+	},
+	"mixins": [
+		{
+			"config": "lazytoclick.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.16.0",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"modmenu": "*"
+	}
+}
